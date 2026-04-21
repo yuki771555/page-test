@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-logo">Portfolio</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="メニュー">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-greeting">こんにちは、私は</p>
+        <h1 class="hero-name">Your Name</h1>
+        <p class="hero-title">Frontend Developer &amp; UI Designer</p>
+        <p class="hero-desc">
+          美しく、使いやすいWebサイトを作ることが好きです。<br />
+          モダンな技術でユーザー体験を高めることに情熱を持っています。
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">作品を見る</a>
+          <a href="#contact" class="btn btn-outline">連絡する</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar">
+            <span>YN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Webフロントエンド開発を中心に活動しているエンジニアです。
+              ユーザーが直感的に操作できるインターフェースを設計・実装することを得意としています。
+            </p>
+            <p>
+              新しい技術のキャッチアップが好きで、常に最新のトレンドを追いかけています。
+              チームでの開発経験も豊富で、コードレビューやドキュメント整備にも積極的に取り組んでいます。
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">20+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Frontend</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">HTML / CSS</span><div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div></li>
+              <li><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></li>
+              <li><span class="skill-name">React</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></li>
+              <li><span class="skill-name">TypeScript</span><div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div></li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Tools &amp; Others</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></li>
+              <li><span class="skill-name">Figma</span><div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div></li>
+              <li><span class="skill-name">Node.js</span><div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div></li>
+              <li><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-img project-img-1"></div>
+            <div class="project-info">
+              <span class="project-tag">React</span>
+              <h3>Eコマースサイト</h3>
+              <p>モダンなUIを持つショッピングサイト。カート機能や決済フローを実装。</p>
+              <div class="project-links">
+                <a href="#" class="link">GitHub →</a>
+                <a href="#" class="link">Demo →</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img project-img-2"></div>
+            <div class="project-info">
+              <span class="project-tag">JavaScript</span>
+              <h3>タスク管理アプリ</h3>
+              <p>ドラッグ&ドロップ対応のタスク管理ツール。ローカルストレージでデータ永続化。</p>
+              <div class="project-links">
+                <a href="#" class="link">GitHub →</a>
+                <a href="#" class="link">Demo →</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-img project-img-3"></div>
+            <div class="project-info">
+              <span class="project-tag">TypeScript</span>
+              <h3>天気予報ダッシュボード</h3>
+              <p>外部APIを使った天気表示アプリ。グラフで1週間の予報を可視化。</p>
+              <div class="project-links">
+                <a href="#" class="link">GitHub →</a>
+                <a href="#" class="link">Demo →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-desc">お気軽にご連絡ください。お仕事のご依頼やご質問をお待ちしています。</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">お名前</label>
+              <input type="text" id="name" name="name" placeholder="山田 太郎" required />
+            </div>
+            <div class="form-group">
+              <label for="email">メールアドレス</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">メッセージ</label>
+            <textarea id="message" name="message" rows="5" placeholder="メッセージをここに入力してください..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">送信する</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Your Name. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://twitter.com/" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
